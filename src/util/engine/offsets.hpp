@@ -2,9 +2,8 @@
 #pragma once
 #include <cstdint>
 #include <string>
-
 namespace Offsets {
-    inline std::string ClientVersion = "version-e380c8edc8f6477c";
+    inline std::string ClientVersion = "version-1849ecbff0824113";
 
     namespace AnimationTrack {
          inline constexpr uintptr_t Animation = 0xd0;
@@ -18,7 +17,7 @@ namespace Offsets {
          inline constexpr uintptr_t AssemblyAngularVelocity = 0xfc;
          inline constexpr uintptr_t AssemblyLinearVelocity = 0xf0;
          inline constexpr uintptr_t Color3 = 0x194;
-         inline constexpr uintptr_t Material = 0x228;
+         inline constexpr uintptr_t Material = 0x0;
          inline constexpr uintptr_t Position = 0x12c;
          inline constexpr uintptr_t Primitive = 0x148;
          inline constexpr uintptr_t PrimitiveFlags = 0x24d;
@@ -28,6 +27,16 @@ namespace Offsets {
          inline constexpr uintptr_t Size = 0x1b0;
          inline constexpr uintptr_t Transparency = 0xf0;
          inline constexpr uintptr_t ValidatePrimitive = 0x6;
+    }
+
+    namespace BaseScript {
+         inline constexpr uintptr_t IsCoreScript = 0x0;
+         inline constexpr uintptr_t ModuleFlags = 0xfffffffffffffffc;
+    }
+
+    namespace ByteCode {
+         inline constexpr uintptr_t Pointer = 0x10;
+         inline constexpr uintptr_t Size = 0x20;
     }
 
     namespace Camera {
@@ -57,15 +66,15 @@ namespace Offsets {
     }
 
     namespace FFlags {
-         inline constexpr uintptr_t DebugDisableTimeoutDisconnect = 0x662f8a8;
-         inline constexpr uintptr_t EnableLoadModule = 0x661eb88;
-         inline constexpr uintptr_t PartyPlayerInactivityTimeoutInSeconds = 0x65e3da4;
-         inline constexpr uintptr_t TaskSchedulerTargetFps = 0x6f49f28;
-         inline constexpr uintptr_t WebSocketServiceEnableClientCreation = 0x663c738;
+         inline constexpr uintptr_t DebugDisableTimeoutDisconnect = 0x67440e0;
+         inline constexpr uintptr_t EnableLoadModule = 0x67333c8;
+         inline constexpr uintptr_t PartyPlayerInactivityTimeoutInSeconds = 0x66f7db8;
+         inline constexpr uintptr_t TaskSchedulerTargetFps = 0x7065e7c;
+         inline constexpr uintptr_t WebSocketServiceEnableClientCreation = 0x6750ee8;
     }
 
     namespace FakeDataModel {
-         inline constexpr uintptr_t Pointer = 0x77a03a8;
+         inline constexpr uintptr_t Pointer = 0x78a24c8;
          inline constexpr uintptr_t RealDataModel = 0x1c0;
     }
 
@@ -89,7 +98,7 @@ namespace Offsets {
          inline constexpr uintptr_t FloorMaterial = 0x190;
          inline constexpr uintptr_t Health = 0x194;
          inline constexpr uintptr_t HipHeight = 0x1a0;
-         inline constexpr uintptr_t HumanoidState = 0x860;
+         inline constexpr uintptr_t HumanoidState = 0x888;
          inline constexpr uintptr_t HumanoidStateID = 0x20;
          inline constexpr uintptr_t Jump = 0x1dd;
          inline constexpr uintptr_t JumpHeight = 0x1ac;
@@ -98,7 +107,7 @@ namespace Offsets {
          inline constexpr uintptr_t MaxSlopeAngle = 0x1b8;
          inline constexpr uintptr_t RigType = 0x1c8;
          inline constexpr uintptr_t Walkspeed = 0x1d4;
-         inline constexpr uintptr_t WalkspeedCheck = 0x3a8;
+         inline constexpr uintptr_t WalkspeedCheck = 0x3c0;
     }
 
     namespace Instance {
@@ -108,7 +117,7 @@ namespace Offsets {
          inline constexpr uintptr_t AttributeToValue = 0x18;
          inline constexpr uintptr_t ChildrenEnd = 0x8;
          inline constexpr uintptr_t ChildrenStart = 0x70;
-         inline constexpr uintptr_t ClassBase = 0xc98;
+         inline constexpr uintptr_t ClassBase = 0xc58;
          inline constexpr uintptr_t ClassDescriptor = 0x18;
          inline constexpr uintptr_t ClassName = 0x8;
          inline constexpr uintptr_t Name = 0xb0;
@@ -129,6 +138,10 @@ namespace Offsets {
          inline constexpr uintptr_t OutdoorAmbient = 0x108;
     }
 
+    namespace LocalScript {
+         inline constexpr uintptr_t ByteCode = 0x0;
+    }
+
     namespace MeshPart {
          inline constexpr uintptr_t MeshId = 0x2e0;
          inline constexpr uintptr_t Texture = 0x310;
@@ -137,7 +150,7 @@ namespace Offsets {
     namespace Misc {
          inline constexpr uintptr_t Adornee = 0x108;
          inline constexpr uintptr_t AnimationId = 0xd0;
-         inline constexpr uintptr_t RequireLock = 0x878;
+         inline constexpr uintptr_t RequireLock = 0x0;
          inline constexpr uintptr_t StringLength = 0x10;
          inline constexpr uintptr_t Value = 0xd0;
     }
@@ -147,10 +160,14 @@ namespace Offsets {
          inline constexpr uintptr_t Scale = 0x154;
     }
 
+    namespace ModuleScript {
+         inline constexpr uintptr_t ByteCode = 0x0;
+    }
+
     namespace MouseService {
          inline constexpr uintptr_t InputObject = 0x100;
          inline constexpr uintptr_t MousePosition = 0xec;
-         inline constexpr uintptr_t SensitivityPointer = 0x787a6c0;
+         inline constexpr uintptr_t SensitivityPointer = 0x7979d10;
     }
 
     namespace Player {
@@ -169,7 +186,7 @@ namespace Offsets {
 
     namespace PlayerConfigurer {
          inline constexpr uintptr_t OverrideDuration = 0x1f8;
-         inline constexpr uintptr_t Pointer = 0x777c870;
+         inline constexpr uintptr_t Pointer = 0x78802a8;
     }
 
     namespace PlayerMouse {
@@ -205,18 +222,18 @@ namespace Offsets {
     }
 
     namespace Sky {
-         inline constexpr uintptr_t MoonAngularSize = 0x21c;
-         inline constexpr uintptr_t MoonTextureId = 0xd8;
-         inline constexpr uintptr_t SkyboxBk = 0x100;
-         inline constexpr uintptr_t SkyboxDn = 0x128;
-         inline constexpr uintptr_t SkyboxFt = 0x150;
-         inline constexpr uintptr_t SkyboxLf = 0x178;
-         inline constexpr uintptr_t SkyboxOrientation = 0x210;
-         inline constexpr uintptr_t SkyboxRt = 0x1a0;
-         inline constexpr uintptr_t SkyboxUp = 0x1c8;
-         inline constexpr uintptr_t StarCount = 0x220;
-         inline constexpr uintptr_t SunAngularSize = 0x214;
-         inline constexpr uintptr_t SunTextureId = 0x1f0;
+         inline constexpr uintptr_t MoonAngularSize = 0x25c;
+         inline constexpr uintptr_t MoonTextureId = 0xe0;
+         inline constexpr uintptr_t SkyboxBk = 0x110;
+         inline constexpr uintptr_t SkyboxDn = 0x140;
+         inline constexpr uintptr_t SkyboxFt = 0x170;
+         inline constexpr uintptr_t SkyboxLf = 0x1a0;
+         inline constexpr uintptr_t SkyboxOrientation = 0x250;
+         inline constexpr uintptr_t SkyboxRt = 0x1d0;
+         inline constexpr uintptr_t SkyboxUp = 0x200;
+         inline constexpr uintptr_t StarCount = 0x260;
+         inline constexpr uintptr_t SunAngularSize = 0x254;
+         inline constexpr uintptr_t SunTextureId = 0x230;
     }
 
     namespace SpecialMesh {
@@ -225,7 +242,7 @@ namespace Offsets {
     }
 
     namespace StatsItem {
-         inline constexpr uintptr_t Value = 0x1c8;
+         inline constexpr uintptr_t Value = 0x28d;
     }
 
     namespace TaskScheduler {
@@ -234,7 +251,7 @@ namespace Offsets {
          inline constexpr uintptr_t JobName = 0x18;
          inline constexpr uintptr_t JobStart = 0x1d0;
          inline constexpr uintptr_t MaxFPS = 0x1b0;
-         inline constexpr uintptr_t Pointer = 0x78e3008;
+         inline constexpr uintptr_t Pointer = 0x79e1868;
          inline constexpr uintptr_t RenderJobToFakeDataModel = 0x38;
          inline constexpr uintptr_t RenderJobToRenderView = 0x218;
     }
@@ -250,7 +267,7 @@ namespace Offsets {
 
     namespace VisualEngine {
          inline constexpr uintptr_t Dimensions = 0x720;
-         inline constexpr uintptr_t Pointer = 0x75278c0;
+         inline constexpr uintptr_t Pointer = 0x76180d0;
          inline constexpr uintptr_t ToDataModel1 = 0x700;
          inline constexpr uintptr_t ToDataModel2 = 0x1c0;
          inline constexpr uintptr_t ViewMatrix = 0x4b0;
@@ -261,9 +278,9 @@ namespace Offsets {
          inline constexpr uintptr_t DistributedGameTime = 0x440;
          inline constexpr uintptr_t Gravity = 0x1d8;
          inline constexpr uintptr_t GravityContainer = 0x398;
-         inline constexpr uintptr_t PrimitivesPointer1 = 0x0;
-         inline constexpr uintptr_t PrimitivesPointer2 = 0x0;
-         inline constexpr uintptr_t ReadOnlyGravity = 0x968;
+         inline constexpr uintptr_t PrimitivesPointer1 = 0x398;
+         inline constexpr uintptr_t PrimitivesPointer2 = 0x248;
+         inline constexpr uintptr_t ReadOnlyGravity = 0x980;
     }
 
 }
